@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { 
+            /* Responsive width: 350px for extension, scales up to 600px for web/RDP */
+            max-width: 600px; 
+            min-width: 350px;
+            margin: 0 auto; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 15px;
+            background-color: #1a1a1a; 
+            color: #e0e0e0;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        .header h2 { margin: 0; color: #3498db; font-size: 18px; }
+        .header p { margin: 5px 0 0; font-size: 10px; opacity: 0.7; }
+
+        .intro-text { 
+            font-size: 10px; color: #95a5a6; line-height: 1.4; 
+            margin: 10px 0; font-style: italic; text-align: center;
+        }
+
+        .data-container { background: #2d2d2d; border-radius: 8px; padding: 10px; }
+        
+        .row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #3d3d3d;
+        }
+        .row:last-child { border-bottom: none; }
+
+        .label { font-size: 11px; color: #95a5a6; text-transform: uppercase; }
+        .value { font-size: 13px; font-weight: bold; color: #fff; max-width: 180px; overflow: hidden; text-overflow: ellipsis; }
+
+        .copy-btn {
+            background: #34495e;
+            color: #ecf0f1;
+            border: none;
+            padding: 4px 8px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 10px;
+            transition: 0.2s;
+        }
+        .copy-btn:hover { background: #3498db; }
+
+        .action-btn {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        #status { font-size: 10px; text-align: center; margin-top: 10px; color: #2ecc71; font-family: monospace; }
+
+        .footer-note {
+            margin-top: 15px; font-size: 9px; color: #555; 
+            text-align: center; border-top: 1px solid #333; padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h2>zip Coder01 by TTSFX</h2>
+        <p>Global Marketing Environment Detector</p>
+    </div>
+
+    <div class="intro-text">
+        Environment Analysis Tool: Verify network integrity and metadata consistency.
+    </div>
+
+    <div class="data-container">
+        <div class="row">
+            <div class="label">IP Address</div>
+            <div id="ip" class="value">0.0.0.0</div>
+            <button class="copy-btn" data-target="ip">Copy</button>
+        </div>
+        <div class="row">
+            <div class="label">Timezone</div>
+            <div id="timezone" class="value">---</div>
+            <button class="copy-btn" data-target="timezone">Copy</button>
+        </div>
+        <div class="row">
+            <div class="label">Street/Map</div>
+            <div id="street" class="value">---</div>
+            <button class="copy-btn" data-target="street">Copy</button>
+        </div>
+        <div class="row">
+            <div class="label">Zip Code</div>
+            <div id="zip" class="value">---</div>
+            <button class="copy-btn" data-target="zip">Copy</button>
+        </div>
+        <div class="row">
+            <div class="label">City/Reg</div>
+            <div id="city-reg" class="value">---</div>
+            <button class="copy-btn" data-target="city-reg">Copy</button>
+        </div>
+        
+        <div class="row">
+            <div class="label">Resolution</div>
+            <div id="res" class="value">---</div>
+            <button class="copy-btn" data-target="res">Copy</button>
+        </div>
+        <div class="row">
+            <div class="label">Browser</div>
+            <div id="browser" class="value">---</div>
+            <button class="copy-btn" data-target="browser">Copy</button>
+        </div>
+    </div>
+
+    <button id="refresh" class="action-btn">SCAN ENVIRONMENT</button>
+    <div id="status">SYSTEM STATUS: READY</div>
+
+    <div class="footer-note">
+        TTSFX Digital Environment Management v1.0.0 <br>
+        Encrypted Extraction via Secure Gateways
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

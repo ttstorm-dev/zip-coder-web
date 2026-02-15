@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "zip Coder01 by TTSFX",
+  "version": "1.0",
+  "description": "Professional Marketing Tool: One-click extraction of IP, Zip, Street, Region, and Hardware ID.",
+  "author": "TTSFX",
+  "permissions": [
+    "activeTab", 
+    "scripting", 
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.cloudflare.com/*",
+    "http://ip-api.co/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+    "16": "icons/icon128.png",
+    "48": "icons/preview.png",
+    "128": "icons/banner.png"
+ }
+  },
+  "icons": {
+    "16": "icons/icon128.png",
+    "48": "icons/preview.png",
+    "128": "icons/banner.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
